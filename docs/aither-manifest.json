@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1",
+  "name": "awindex",
+  "description": "A curated, git-backed map of the internet \u2014 .aither keywords and trust you can check.",
+  "url": "https://aitherium.github.io/awindex/",
+  "repository": "https://github.com/Aitherium/awindex",
+  "kind": "tool",
+  "status": "public",
+  "adopt": "Resolve an .aither keyword, or check an entry's evidence-based trust tier, offline.",
+  "pairs_with": [
+    "awfind",
+    "awresearch",
+    "awbrowse",
+    "awdk"
+  ],
+  "includes": [],
+  "speaks_to": null,
+  "generated_at": "2026-12-29T19:59:40Z"
+}
